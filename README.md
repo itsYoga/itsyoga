@@ -52,6 +52,12 @@ Copy-on-write CLI safety layer in Rust (`run`, `diff`, `undo`, `commit`) built f
 
 ---
 
+## Open Source
+
+- **[huggingface/transformers](https://github.com/huggingface/transformers)** — Fixed six broken v5 migration guide examples across `WeightConverter`, `TokenizersBackend`, BPE initialization, `AutoImageProcessor.register`, and `transformers chat` ([#51807](https://github.com/huggingface/transformers/pull/51807)).
+
+---
+
 ## Experience & Background
 
 - **Teaching Assistant, Introduction to iOS Application Development** — National Taiwan Ocean University *(Sep. 2026 – Jan. 2027)*
@@ -71,5 +77,13 @@ Copy-on-write CLI safety layer in Rust (`run`, `diff`, `undo`, `commit`) built f
 | **Web & Infrastructure** | React, Next.js, FastAPI, Celery, Flutter, MCP, Docker, Redis, PostgreSQL, Firebase, GCP, GitHub Actions, pytest, SwiftPM |
 
 ---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsYoga/itsyoga/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsYoga/itsyoga/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/itsYoga/itsyoga/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
 
 <sub>Outside of code: <a href="https://yujialiang.com/photography">photography</a> (darkroom officer at NTUPhoto), volleyball, guitar, and scuba diving.</sub>
