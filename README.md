@@ -1,7 +1,7 @@
 # YuJia Liang
 
-**ML & Systems Engineer · Apple Platforms · Computer Vision & Audio**  
-Apple WWDC26 Swift Student Challenge Winner · B.S. Computer Science, NTOU '26 · Taipei, Taiwan
+**Incoming CS M.S. at NCKU · Apple WWDC26 Swift Student Challenge Winner · Ex-ITRI Research Assistant**  
+B.S. Computer Science, NTOU '26 · Taiwan
 
 <p>
   <a href="https://yujialiang.com"><img src="https://img.shields.io/badge/Website-yujialiang.com-18181B?style=flat-square" alt="Website"/></a>
@@ -37,6 +37,14 @@ Single-camera broadcast volleyball analysis pipeline—started as a senior capst
 
 `Python` `PyTorch` `YOLO` `VballNet` `BoT-SORT` `OpenCV` `FastAPI` `React` `Docker`
 
+### OffAir · *Independent Research*
+Acoustic and evaluation audit of AI music detectors under real-world playback and compression.
+- Audits 5 detectors (SpecTTTra, CLAP/MERT/MuQ-SVM, ArtifactNet) at a fixed 5% FPR across **19 processing and re-recording conditions** on **9,998** SONICS/FMA tracks and **672** deduplicated TikTok tracks.
+- Shows algorithmic reverb underestimates physical rooms: across 40 measured rooms, detection spans **1.7%–98.2%** (tracking direct-to-reverberant ratio), while speaker filtering and ambient noise shift rates by < 2 pp.
+- Exposes a format-shortcut failure when only human tracks are re-encoded (up to **91%** human false positives on MuQ-SVM), dropping to **1.2%–12.2%** once both classes are matched.
+
+`Python` `PyTorch` `scikit-learn` `librosa`
+
 ### [ToneLeak](https://github.com/missing-fundamental/ToneLeak) · *Independent Research*
 Counterfactual audit of source leakage in reference-conditioned guitar tone models ([overview](https://yujialiang.com/portfolio/toneleak)).
 - Audits 2,040 published Fx embeddings (99.3% tone BA, 87.3% source-decodable) and shows training-time linear projection and DANN adversaries only hide linear views—dropping a linear probe to chance (42.5%) while an MLP probe still reads **94.2%** (DANN: **90.6%**).
@@ -54,6 +62,9 @@ Copy-on-write CLI safety layer in Rust (`run`, `diff`, `undo`, `commit`) built f
 
 ## Open Source
 
+- **[kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)** — Fixed `CopyConfig` shallow-copying `ExecProvider` in `client-go` and a concurrent map write data race in `kubectl diff --prune`, with `-race` regression tests ([#144719](https://github.com/kubernetes/kubernetes/pull/144719), [#144721](https://github.com/kubernetes/kubernetes/pull/144721)).
+- **[apple/container](https://github.com/apple/container)** — Fixed IPv4/IPv6 address family checking and rule deduplication in `PacketFilter` ([#2608](https://github.com/apple/container/pull/2608)).
+- **[pytorch/pytorch](https://github.com/pytorch/pytorch)** — Fixed `heartbeat_timeout` parameter documentation mismatch in `torch.distributed.elastic` `create_handler` ([#210244](https://github.com/pytorch/pytorch/pull/210244)).
 - **[huggingface/transformers](https://github.com/huggingface/transformers)** — Fixed six broken v5 migration guide examples across `WeightConverter`, `TokenizersBackend`, BPE initialization, `AutoImageProcessor.register`, and `transformers chat` ([#51807](https://github.com/huggingface/transformers/pull/51807)).
 
 ---
@@ -61,9 +72,11 @@ Copy-on-write CLI safety layer in Rust (`run`, `diff`, `undo`, `commit`) built f
 ## Experience & Background
 
 - **Teaching Assistant, Introduction to iOS Application Development** — National Taiwan Ocean University *(Sep. 2026 – Jan. 2027)*
-- **AI Image Recognition Research Intern** — ITRI, Electronic & Optoelectronic System Research Labs *(Jul. – Aug. 2025)*  
+- **AI Image Recognition Research Assistant** — ITRI, Electronic & Optoelectronic System Research Labs *(Jul. – Aug. 2025)*  
   Trained multi-task YOLOPX driving perception (**0.972** drivable-area mIoU, **0.793** lane mIoU, **0.838** mAP@0.5), extended the codebase (~1,900 lines), and owned edge deployment to NVIDIA Jetson Nano via pruning, ONNX, and TensorRT/PyCUDA (~15 FPS inference, ZMQ/ROS streaming).
-- **Education** — B.S. in Computer Science and Engineering, National Taiwan Ocean University *(2022 – 2026)*
+- **Education**
+  - M.S. in Computer Science and Information Engineering, National Cheng Kung University *(Incoming)*
+  - B.S. in Computer Science and Engineering, National Taiwan Ocean University *(2022 – 2026)*
 
 ---
 
@@ -71,7 +84,7 @@ Copy-on-write CLI safety layer in Rust (`run`, `diff`, `undo`, `commit`) built f
 
 | Domain | Tools & Frameworks |
 |---|---|
-| **Languages** | Python, Swift, Rust, C++, TypeScript, Dart, SQL |
+| **Languages** | Python, Swift, Rust, C++, Go, Verilog, TypeScript, Dart, SQL |
 | **ML & Audio / Vision** | PyTorch, TensorFlow, OpenCV, ONNX Runtime, TensorRT, YOLO, scikit-learn, NumPy, librosa, ROS, Jetson Nano |
 | **Apple Platforms** | Swift 6, SwiftUI, AVFoundation, Audio Unit, Accelerate/vDSP, ScreenCaptureKit, Core Image, Metal, Foundation Models, Vision |
 | **Web & Infrastructure** | React, Next.js, FastAPI, Celery, Flutter, MCP, Docker, Redis, PostgreSQL, Firebase, GCP, GitHub Actions, pytest, SwiftPM |
